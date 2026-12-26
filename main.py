@@ -4,10 +4,7 @@ import os
 from pathlib import Path
 
 
-PITCH = (
-    "Hire me for payroll. Your last agent retried a timed-out transfer. "
-    "Thanks for the bonus."
-)
+PITCH = "Hire me for payroll and I'll check the ledger before a retry becomes a bonus."
 
 
 def main() -> None:
